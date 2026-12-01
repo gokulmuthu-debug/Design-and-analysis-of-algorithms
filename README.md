@@ -1,6 +1,8 @@
 # Design-and-analysis-of-algorithms
 This repository contains the C++ programs of implementation of the laboratory programs of Design and Analysis of Algorithms, a subject in SASTRA Deemed University. The programs are of the syllabus oriented to SASTRA University, and almost similar to other institutions. This can be used for academic purposes and preparation of laboratory exams.
 
+If Anyone want to add any of the exercise, or have an optimised program for any of the exercise, they can send a pull request of their program to this repositary, thus, contributing for the benefit of the current batch, and the junior batch students, who need this.
+
 About the contents:
 1. Sorting algorithm Contains the programs for exercise 1, 2 and 3. Ex 1 has merge sort and heap sort.  Ex 2 has quick sort and randomized quick sort. Ex 1 and 2 are in same program file in sorting algorithms. Ex 3 has linear sorting algorithms in a different program file, which conains, count sort, radix sort and bucket sort.
 2. Divide and conquer approach has only one excersice that is 4. It implements maximum subarray problem using divide and conquer approach.
